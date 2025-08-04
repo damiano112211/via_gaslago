@@ -1,0 +1,59 @@
+#: locale=it
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_CD680F48_E955_0F7C_41CC_E315F3522097.text = CLICCA IN UN PUNTO PER MUOVERTI VERSO QUELLA DIREZIONE
+
+## Media
+
+### Audio
+audiores_F456F19E_D761_1E21_41D2_E6319BE33562.mp3Url = media/audio_F4F80C32_D767_0661_41E3_BA957DA615A6_it.mp3
+
+### Image
+imlevel_CCED0F30_E955_0F2C_41E3_58831CAB7F26.url = media/panorama_EA493F94_D404_5362_41DD_D9974B8263F3_HS_sg46tih2_it.png
+
+### Subtitle
+panorama_CAA966BC_D76C_4252_41E8_B3E8CFD3F24F.subtitle = VIA GASLAGO
+panorama_EACB8328_D407_F3A2_41B5_B1930B29881A.subtitle = VIA GASLAGO
+panorama_EACBB616_D404_356E_41DA_BE42F16E1DE5.subtitle = VIA GASLAGO
+panorama_EAC44683_D404_7566_41B6_3236BB74B656.subtitle = VIA GASLAGO
+panorama_EA33DB30_D404_53A2_41C5_08E65617480D.subtitle = VIA GASLAGO
+panorama_EAC53C60_D404_F5A2_41D9_3E2B661DC88B.subtitle = VIA GASLAGO
+panorama_EA493F94_D404_5362_41DD_D9974B8263F3.subtitle = VIA GASLAGO
+panorama_972911BE_D404_4E9E_41EA_A9CB0C0607F5.subtitle = VIA GASLAGO
+panorama_EA7C5656_D404_75EE_41E5_55880B441285.subtitle = VIA GASLAGO
+panorama_CA26D052_E8F5_F16C_41B1_BE35A4F84309.subtitle = VIA GASLAGO
+panorama_CA0B1066_E8F5_7134_41E6_B6F357E5296B.subtitle = VIA GASLAGO
+panorama_CA5B3576_E8F5_1314_41C6_2C3E0EF0560A.subtitle = VIA GASLAGO
+panorama_CAAB69B1_E8F7_132C_41B2_DD16D585AC66.subtitle = VIA GASLAGO
+
+### Title
+panorama_972911BE_D404_4E9E_41EA_A9CB0C0607F5.label = BAGNO
+panorama_EA7C5656_D404_75EE_41E5_55880B441285.label = BAGNO
+panorama_EA33DB30_D404_53A2_41C5_08E65617480D.label = CUCINA
+panorama_EAC53C60_D404_F5A2_41D9_3E2B661DC88B.label = CUCINA
+
+panorama_CAA966BC_D76C_4252_41E8_B3E8CFD3F24F.label = DISIMPEGNO
+
+panorama_EA493F94_D404_5362_41DD_D9974B8263F3.label = INGRESSO
+panorama_EAC44683_D404_7566_41B6_3236BB74B656.label = LIVING
+panorama_EACBB616_D404_356E_41DA_BE42F16E1DE5.label = LIVING
+panorama_CA26D052_E8F5_F16C_41B1_BE35A4F84309.label = MATRIMONIALE
+panorama_CA5B3576_E8F5_1314_41C6_2C3E0EF0560A.label = MATRIMONIALE
+panorama_CA0B1066_E8F5_7134_41E6_B6F357E5296B.label = MATRIMONIALE
+panorama_CAAB69B1_E8F7_132C_41B2_DD16D585AC66.label = MATRIMONIALE
+panorama_EACB8328_D407_F3A2_41B5_B1930B29881A.label = SALOTTO
+
+## Skin
+
+### Multiline Text
+HTMLText_D6FF7796_C4E9_C167_41C4_8C7FAB8D824F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:3.7755102040816326vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:3.78vmin;"><B>{{TITLE}}</B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.836734693877551vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:1.84vmin;"><B>{{Subtitle}}</B></SPAN></SPAN></DIV></div>
+HTMLText_D6FF7796_C4E9_C167_41C4_8C7FAB8D824F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:5.1388888888888875vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:5.14vmin;"><B>{{TITLE}}</B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:2.499999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.5vmin;"><B>{{Subtitle}}</B></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = VIA GASLAGO
